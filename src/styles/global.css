@@ -1,0 +1,113 @@
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-*: initial;
+  --color-panna: #f3e9d8;
+  --color-marroncino: #e4d3b9;
+  --color-caffe: #4b2e1e;
+  --color-testo: #2e211a;
+  --color-tortora: #6b5546;
+  --color-oliva: #4e5b2e;
+  --color-bordo: #8f7660;
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    interpolate-size: allow-keywords;
+  }
+  body {
+    background: var(--color-panna);
+    color: var(--color-testo);
+    line-height: 1.65;
+  }
+  h1, h2, h3 {
+    color: var(--color-caffe);
+    font-weight: 600;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  a { text-underline-offset: 0.25em; }
+  button, summary { cursor: pointer; }
+  :focus-visible {
+    outline: 2px solid var(--color-oliva);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .link { color: var(--color-oliva); text-decoration: underline; }
+  .link:hover { color: var(--color-caffe); }
+
+  .caso h4 { color: var(--color-caffe); font-weight: 600; }
+  .caso p { margin-top: 0.5rem; max-width: 75ch; }
+  .caso p:first-child { margin-top: 0; }
+
+  /* Segno + che diventa - quando il progetto è aperto */
+  .segno { position: relative; width: 1rem; height: 1rem; flex: none; }
+  .segno::before, .segno::after {
+    content: '';
+    position: absolute;
+    inset: calc(50% - 1px) 0 auto;
+    height: 2px;
+    background: var(--color-oliva);
+    transition: rotate 0.3s ease;
+  }
+  .segno::after { rotate: 90deg; }
+  details[open] > summary .segno::after { rotate: 0deg; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover h3 { color: var(--color-oliva); }
+}
+
+@layer components {
+  footer :focus-visible { outline-color: var(--color-panna); }
+}
+
+/* ---- Movimento: attivo solo per chi non ha chiesto di ridurlo ---- */
+@media (prefers-reduced-motion: no-preference) {
+  /* Dissolvenza mentre si scende. La classe visibile è aggiunta da useDissolvenza. */
+  .appare {
+    opacity: 0;
+    translate: 0 1.5rem;
+    transition: opacity 0.8s ease, translate 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .appare.visibile { opacity: 1; translate: none; }
+
+  .entra { animation: entra 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .entra-foto { animation: entra-foto 1s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+
+  details::details-content {
+    block-size: 0;
+    opacity: 0;
+    overflow: clip;
+    transition: block-size 0.4s ease, opacity 0.4s ease, content-visibility 0.4s allow-discrete;
+  }
+  details[open]::details-content { block-size: auto; opacity: 1; }
+
+  /* La presentazione sfuma mentre esce dallo schermo */
+  @supports (animation-timeline: view()) {
+    .sfuma {
+      animation: sfuma linear both;
+      animation-timeline: view();
+      animation-range: exit 20% exit 100%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  .appare { opacity: 1; translate: none; }
+}
+
+@keyframes entra { from { opacity: 0; translate: 0 1rem; } }
+@keyframes entra-foto { from { opacity: 0; scale: 0.85; } }
+@keyframes sfuma { to { opacity: 0; } }

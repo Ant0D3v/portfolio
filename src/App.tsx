@@ -106,8 +106,16 @@ export function App({ lingua }: { lingua: Lingua }) {
               <li key={c.area.it} className="appare">
                 <h3 className="flex items-center gap-3 text-lg"><Icona nome={c.icona} />{c.area[lingua]}</h3>
                 <p className="mt-1">{c.voci[lingua]}</p>
-                <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
-                  {c.progetti.map((id) => <a key={id} className="link" href={`#${id}`}>{titoloDi(id, lingua)}</a>)}
+                <p className='text-caffè font-bold'>Esempi applicativi:</p>
+                <p className="mt-2 flex flex-wrap gap-x-2 gap-y-1">
+                  {c.progetti.map((id, i) => (
+                    <span key={id}>
+                      <a className="link" href={`#${id}`}>
+                        {titoloDi(id, lingua)}
+                      </a>
+                      {i < c.progetti.length - 1 && ','}
+                    </span>
+                  ))}
                 </p>
               </li>
             ))}

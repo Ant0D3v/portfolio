@@ -95,7 +95,7 @@ export const formazione: Tappa[] = [
 export const competenze: { icona: NomeIcona; area: Testo; voci: Testo; progetti: string[] }[] = [
   {
     icona: 'codice',
-    area: t('Sviluppo web', 'Web development'),
+    area: t('Applicazioni web', 'Web application'),
     voci: uguale('TypeScript, React, Next.js, Tailwind CSS, PostgreSQL, Supabase, PocketBase'),
     progetti: ['gestionale-the-backspace', 'gestionale-gioielleria', 'sito-the-backspace'],
   },
@@ -103,7 +103,7 @@ export const competenze: { icona: NomeIcona; area: Testo; voci: Testo; progetti:
     icona: 'sicurezza',
     area: t('Sicurezza', 'Security'),
     voci: t('Penetration testing, analisi delle vulnerabilità, refactoring', 'Penetration testing, vulnerability analysis, refactoring'),
-    progetti: ['sicurezza-applicazione-medica', 'telemetria-obd'],
+    progetti: ['sicurezza-applicazione-medica', 'telemetria-obd', 'sicurezza-usabile'],
   },
   {
     icona: 'cervello',
@@ -149,7 +149,7 @@ export const certificazioni: { icona: NomeIcona; area: Testo; voci: { nome: Test
     ],
   },
    {
-    icona: 'premio',
+    icona: 'libro',
     area: t('Insegnamento e Formazione', 'Teaching and Training'),
     voci: [
       { nome: uguale('Pekit Supervisor'), ente: 'Pekit Servizi' },

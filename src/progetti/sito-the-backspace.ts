@@ -3,6 +3,7 @@ import type { Progetto } from './tipi';
 export default {
   gruppo: 'lavori',
   icona: 'sito',
+  link: 'https://thebackspace.it',
   ordine: 11,
   it: {
     titolo: 'Sito The Backspace',

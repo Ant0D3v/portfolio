@@ -2,32 +2,56 @@ import type { Progetto } from './tipi';
 
 export default {
   gruppo: 'triennale',
-  icona: 'telefono',
+  icona: 'schermo',
   ordine: 30,
   it: {
     titolo: 'POSD',
-    sommario: "Un'app seguita dall'analisi dei requisiti fino allo sviluppo.",
-    contesto: 'Esame di Ingegneria del Software',
-    tecnologie: ['Scrum', 'Redmine', 'UML', 'MVC', 'Sviluppo web'],
+    sommario: "Un'applicazione web sullo sviluppo di software attento alla privacy, seguita dai requisiti al codice.",
+    contesto: 'Esame di Ingegneria del Software, progetto di gruppo',
+    tecnologie: ['HTML', 'CSS', 'JavaScript', 'Flask', 'UML', 'Scrum', 'Redmine'],
     sezioni: [
       {
+        titolo: 'Obiettivo',
         testo: [
-          "Siamo partiti dall'analisi dei requisiti e abbiamo lavorato in modo agile, con Scrum e sprint. La gestione del progetto è passata da Redmine.",
-          "La progettazione comprende casi d'uso, architettura MVC, diagrammi UML delle classi e di sequenza e il database, fino allo sviluppo web.",
+          "POSD sta per Privacy Oriented Software Development. Partendo dalla descrizione dell'applicazione fornita per l'esame, dovevamo progettarla e svilupparla.",
+        ],
+      },
+      {
+        titolo: 'Progettazione',
+        testo: [
+          "Abbiamo analizzato i requisiti con i casi d'uso e definito l'architettura del sistema secondo il modello MVC. Poi abbiamo preparato i diagrammi dei componenti, delle classi e di sequenza e progettato il database.",
+        ],
+      },
+      {
+        titolo: 'Sviluppo',
+        testo: [
+          "Abbiamo realizzato l'applicazione con HTML, CSS, JavaScript e Flask, lavorando a sprint con Scrum e organizzando le attività su Redmine.",
         ],
       },
     ],
   },
   en: {
     titolo: 'POSD',
-    sommario: 'An app taken from requirements analysis through to development.',
-    contesto: 'Software Engineering exam',
-    tecnologie: ['Scrum', 'Redmine', 'UML', 'MVC', 'Web development'],
+    sommario: 'A web application about privacy-aware software development, taken from requirements to code.',
+    contesto: 'Software Engineering exam, group project',
+    tecnologie: ['HTML', 'CSS', 'JavaScript', 'Flask', 'UML', 'Scrum', 'Redmine'],
     sezioni: [
       {
+        titolo: 'Goal',
         testo: [
-          'We started from requirements analysis and worked the agile way, with Scrum and sprints. Project management ran on Redmine.',
-          'The design covers use cases, MVC architecture, UML class and sequence diagrams and the database, through to web development.',
+          'POSD stands for Privacy Oriented Software Development. Starting from the description of the application provided for the exam, we had to design and develop it.',
+        ],
+      },
+      {
+        titolo: 'Design',
+        testo: [
+          'We analysed the requirements with use cases and defined the system architecture following the MVC pattern. We then prepared component, class and sequence diagrams and designed the database.',
+        ],
+      },
+      {
+        titolo: 'Development',
+        testo: [
+          'We built the application with HTML, CSS, JavaScript and Flask, working in Scrum sprints and organising tasks on Redmine.',
         ],
       },
     ],

@@ -59,7 +59,7 @@ export function App({ lingua }: { lingua: Lingua }) {
           <div>
             <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:gap-10">
               <Foto />
-              <div className="entra">
+              <div className="entra text-center sm:text-left">
                 <h1 className="text-6xl leading-none tracking-tight sm:text-7xl 2xl:text-8xl">{profilo.nome}<br />{profilo.cognome}</h1>
                 <p className="mt-5 text-xl font-medium text-caffe sm:text-2xl">{profilo.motto[lingua]}</p>
               </div>

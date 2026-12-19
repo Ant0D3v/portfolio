@@ -12,7 +12,7 @@ Il mio portfolio personale: chi sono, cosa ho studiato e i progetti che ho reali
 - **Progetti**, con descrizione e tecnologie usate:
   - *Lavori:* Gestionale The Backspace, Gestionale Gioielleria, Sito The Backspace
   - *Laurea magistrale:* Human in the Loop nel penetration testing con IA, ResNet50 e Swin-Tiny a confronto, Sicurezza di un'applicazione medica, Download sicuri in un sito di e-banking, Telemetria OBD, Minimi e regressione, Process mining di un e-commerce, GreenCare Services
-  - *Laurea triennale:* Lexi, POSD
+  - *Laurea triennale:* Lexi, POSD, eRooms
 - **Competenze**, collegate ai progetti in cui le ho usate
 - **Certificazioni** e **contatti**
 

@@ -28,8 +28,8 @@ export const suDiMe: Testo[] = [
     "I'm studying for a Master's degree in Computer Science, Security Engineering track, at the University of Bari.",
   ),
   t(
-    "Dal 2023 insegno informatica a Bitonto e seguo le certificazioni PEKIT. Per l'associazione The Backspace ho sviluppato il sito e il gestionale che usa per gestire gli studenti.",
-    'Since 2023 I have been teaching computing in Bitonto and supervising PEKIT certifications. For The Backspace association I built the website and the management app it uses for its students.',
+    "Dal 2023 svolgo attività di docenza di informatica a Bitonto, occupandomi anche dei percorsi per la Certificazione Internazionale di Alfabetizzazione Digitale. Per l'associazione The Backspace ho sviluppato il sito e il gestionale che usa per gestire gli studenti.",
+    'Since 2023, I have been teaching computer science in Bitonto, where I also oversee programs for the International Digital Literacy Certification. For The Backspace association I built the website and the management app it uses for its students.',
   ),
 ];
 
@@ -46,8 +46,8 @@ export const esperienze: Tappa[] = [
     titolo: t('Formatore e Supervisore ICT', 'ICT Trainer and Supervisor'),
     luogo: t('Associazione Culturale The Backspace, Bitonto', 'The Backspace Cultural Association, Bitonto'),
     testo: t(
-      'Supervisore per diverse certificazioni ICT. Tengo corsi su sistemi operativi, programmazione, basi di sicurezza informatica, reti, Microsoft Office, software open source e Linux. Insegno anche Scratch e robotica ai bambini.',
-      'Supervisor for several ICT certifications. I teach courses on operating systems, programming, security basics, networks, Microsoft Office, open source software and Linux. I also teach Scratch and robotics to children.',
+      'Supervisore per diverse certificazioni ICT, erogo corsi su sistemi operativi, programmazione, fondamenti di sicurezza informatica, reti, suite Microsoft Office, software open source e Linux. Realizzo inoltre attività didattiche di coding, robotica educativa e stampa 3D per bambini.',
+      'As a supervisor for various ICT certifications, I teach courses on operating systems, programming, the fundamentals of cybersecurity, networking, the Microsoft Office suite, open-source software, and Linux. I also conduct educational activities for children focused on coding, educational robotics, and 3D printing.',
     ),
   },
   {
